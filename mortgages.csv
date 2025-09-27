@@ -1,0 +1,6 @@
+id,name,purchase_price,down_payment,loan_amount,rate,term,monthly_taxes,monthly_insurance,monthly_payment,zip_code
+1,Thomaston Duplex ,500000,100000,400000,0.065,30,625,208,3361.27,30286
+2,Lithonia Rental on Bird Street,400000,80000,320000,0.0725,30,500.00,166.67,2849.63,30027
+3,Townhome in Decatur,450000,90000,360000,0.0625,30,562.50,187.50,2966.58,30032
+4,5 bed with pool in GA,350000,70000,280000,0.0522,15,437.50,145.83,2829.78,31053
+5,Brownstone in BK,600000,120000,480000,0.0812,30,1000.00,250.00,4812.31,11213
